@@ -1,7 +1,7 @@
 === RemitLand Site ===
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 2.7.51
+Stable tag: 2.7.52
 License: GPLv2 or later
 
 Puts the RemitLand website (homepage and every page, the new design) on this WordPress site, exactly as designed, with live rates from the RemitLand Rates plugin.
@@ -27,6 +27,11 @@ Puts the RemitLand website (homepage and every page, the new design) on this Wor
 * If a caching or optimisation plugin is used (WP Rocket, LiteSpeed Cache, Autoptimize...), clear its cache after updating. The design's scripts are already marked to be skipped by JavaScript optimisers, and the rates re-check themselves right after a cached page loads.
 
 == Changelog ==
+
+= 2.7.52 =
+* Bank Notes calculators: "Place an order" is now "Pickup" and "Sign up" is now "Home Delivery". Pickup opens the booking page straight away with the amount (method=pickup); the "Place an Order" / Lock Rate & Proceed popup moved to the booking page (RemitLand Bank Notes 1.6.1 or later), which then picks Cash Pickup for the customer.
+* Home Delivery is shown disabled; clicking, hovering or focusing it shows a "Coming soon" tooltip.
+* The changed scripts have new file names, so browsers and CDNs that cached the old ones load the new buttons.
 
 = 2.7.51 =
 * Order limits come only from the pairs API (Emon, Dec 21): each leg's BaseMinAmount / BaseMaxAmount, checked against the foreign amount. An empty value means no limit; the hardcoded USD 100 / USD 10,000 is gone.
