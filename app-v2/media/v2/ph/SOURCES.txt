@@ -1,0 +1,218 @@
+Photos in this folder: Unsplash (unsplash.com/license: free to use, including commercially, and to edit; no permission needed).
+Each file is graded (colour calmed 10%, contrast +5%) and resized for RemitLand v2. Original image URL per file:
+1435527173128-983b87201f4d.webp  https://images.unsplash.com/photo-1435527173128-983b87201f4d
+1451187580459-43490279c0fa.webp  https://images.unsplash.com/photo-1451187580459-43490279c0fa
+1478737270239-2f02b77fc618.webp  https://images.unsplash.com/photo-1478737270239-2f02b77fc618
+1494412519320-aa613dfb7738.webp  https://images.unsplash.com/photo-1494412519320-aa613dfb7738
+1500741236341-1b7a0f91f1f6.webp  https://images.unsplash.com/photo-1500741236341-1b7a0f91f1f6
+1501290301209-7a0323622985.webp  https://images.unsplash.com/photo-1501290301209-7a0323622985
+1503365194569-df4e1d04cec1.webp  https://images.unsplash.com/photo-1503365194569-df4e1d04cec1
+1507208773393-40d9fc670acf.webp  https://images.unsplash.com/photo-1507208773393-40d9fc670acf
+1515378791036-0648a3ef77b2.webp  https://images.unsplash.com/photo-1515378791036-0648a3ef77b2
+1517935706615-2717063c2225.webp  https://images.unsplash.com/photo-1517935706615-2717063c2225
+1522199755839-a2bacb67c546.webp  https://images.unsplash.com/photo-1522199755839-a2bacb67c546
+1527192491265-7e15c55b1ed2.webp  https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2
+1532986499443-46a25e056eeb.webp  https://images.unsplash.com/photo-1532986499443-46a25e056eeb
+1541560052-5e137f229371.webp  https://images.unsplash.com/photo-1541560052-5e137f229371
+1541746972996-4e0b0f43e02a.webp  https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a
+1544365712-91cd4904cd07.webp  https://images.unsplash.com/photo-1544365712-91cd4904cd07
+1552474764-aa694c105be2.webp  https://images.unsplash.com/photo-1552474764-aa694c105be2
+1554224155-6726b3ff858f.webp  https://images.unsplash.com/photo-1554224155-6726b3ff858f
+1554224155-cfa08c2a758f.webp  https://images.unsplash.com/photo-1554224155-cfa08c2a758f
+1556741533-2c7e140cd038.webp  https://images.unsplash.com/photo-1556741533-2c7e140cd038
+1556742521-9713bf272865.webp  https://images.unsplash.com/photo-1556742521-9713bf272865
+1558494949-ef010cbdcc31.webp  https://images.unsplash.com/photo-1558494949-ef010cbdcc31
+1560626833-1ef263dc356c.webp  https://images.unsplash.com/photo-1560626833-1ef263dc356c
+1563986768711-b3bde3dc821e.webp  https://images.unsplash.com/photo-1563986768711-b3bde3dc821e
+1566866856854-a0b3d69a62c0.webp  https://images.unsplash.com/photo-1566866856854-a0b3d69a62c0
+1572044162444-ad60f128bdea.webp  https://images.unsplash.com/photo-1572044162444-ad60f128bdea
+1580519542036-c47de6196ba5.webp  https://images.unsplash.com/photo-1580519542036-c47de6196ba5
+1580674285054-bed31e145f59.webp  https://images.unsplash.com/photo-1580674285054-bed31e145f59
+1585412168334-8fa91429cc64.webp  https://images.unsplash.com/photo-1585412168334-8fa91429cc64
+1585944285854-d06c019aaca3.webp  https://images.unsplash.com/photo-1585944285854-d06c019aaca3
+1586528116311-ad8dd3c8310d.webp  https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d
+1586790827327-1750e2e0cc48.webp  https://images.unsplash.com/photo-1586790827327-1750e2e0cc48
+1586880244406-556ebe35f282.webp  https://images.unsplash.com/photo-1586880244406-556ebe35f282
+1588196749597-9ff075ee6b5b.webp  https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b
+1589793463357-5fb813435467.webp  https://images.unsplash.com/photo-1589793463357-5fb813435467
+1590497008432-598f04441de8.webp  https://images.unsplash.com/photo-1590497008432-598f04441de8
+1602016736566-7ed6a58894bd.webp  https://images.unsplash.com/photo-1602016736566-7ed6a58894bd
+1605379399642-870262d3d051.webp  https://images.unsplash.com/photo-1605379399642-870262d3d051
+1605702012553-e954fbde66eb.webp  https://images.unsplash.com/photo-1605702012553-e954fbde66eb
+1606857521015-7f9fcf423740.webp  https://images.unsplash.com/photo-1606857521015-7f9fcf423740
+1609609018625-afef0a259159.webp  https://images.unsplash.com/photo-1609609018625-afef0a259159
+1611974789855-9c2a0a7236a3.webp  https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3
+1614064641938-3bbee52942c7.webp  https://images.unsplash.com/photo-1614064641938-3bbee52942c7
+1616587656977-ac36a5a430bc.webp  https://images.unsplash.com/photo-1616587656977-ac36a5a430bc
+1622675363311-3e1904dc1885.webp  https://images.unsplash.com/photo-1622675363311-3e1904dc1885
+1623631484725-fef26b75b402.webp  https://images.unsplash.com/photo-1623631484725-fef26b75b402
+1628348068343-c6a848d2b6dd.webp  https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd
+1632152133952-98b268dc4b86.webp  https://images.unsplash.com/photo-1632152133952-98b268dc4b86
+1632897271846-b6e3ca78aded.webp  https://images.unsplash.com/photo-1632897271846-b6e3ca78aded
+1633526543814-9718c8922b7a.webp  https://images.unsplash.com/photo-1633526543814-9718c8922b7a
+1635859890085-ec8cb5466806.webp  https://images.unsplash.com/photo-1635859890085-ec8cb5466806
+1640604542825-8d934dc2e5d1.webp  https://images.unsplash.com/photo-1640604542825-8d934dc2e5d1
+1640622304233-7335e936f11b.webp  https://images.unsplash.com/photo-1640622304233-7335e936f11b
+1648747067192-790595bc6d5e.webp  https://images.unsplash.com/photo-1648747067192-790595bc6d5e
+1653762379954-8943c787e78b.webp  https://images.unsplash.com/photo-1653762379954-8943c787e78b
+1663286357473-39dacb93b5d4.webp  https://images.unsplash.com/photo-1663286357473-39dacb93b5d4
+1664575602276-acd073f104c1.webp  https://images.unsplash.com/photo-1664575602276-acd073f104c1
+1671109707550-8b27d99cd2bd.webp  https://images.unsplash.com/photo-1671109707550-8b27d99cd2bd
+1672380135241-c024f7fbfa13.webp  https://images.unsplash.com/photo-1672380135241-c024f7fbfa13
+1681826291722-70bd7e9e6fc3.webp  https://images.unsplash.com/photo-1681826291722-70bd7e9e6fc3
+1684695749267-233af13276d0.webp  https://images.unsplash.com/photo-1684695749267-233af13276d0
+1695668548342-c0c1ad479aee.webp  https://images.unsplash.com/photo-1695668548342-c0c1ad479aee
+1696013910376-c56f76dd8178.webp  https://images.unsplash.com/photo-1696013910376-c56f76dd8178
+1704770064557-416292d1f4bd.webp  https://images.unsplash.com/photo-1704770064557-416292d1f4bd
+1707902665498-a202981fb5ac.webp  https://images.unsplash.com/photo-1707902665498-a202981fb5ac
+1710438399422-2fca27686bcd.webp  https://images.unsplash.com/photo-1710438399422-2fca27686bcd
+1711097383282-28097ae16b1d.webp  https://images.unsplash.com/photo-1711097383282-28097ae16b1d
+1713947506242-8fcae733d158.webp  https://images.unsplash.com/photo-1713947506242-8fcae733d158
+1722080826167-4ea87368cbc5.webp  https://images.unsplash.com/photo-1722080826167-4ea87368cbc5
+1732123197858-3200cfa9097c.webp  https://images.unsplash.com/photo-1732123197858-3200cfa9097c
+1735825764478-674bb8df9d4a.webp  https://images.unsplash.com/photo-1735825764478-674bb8df9d4a
+1735825764485-93a381fd5779.webp  https://images.unsplash.com/photo-1735825764485-93a381fd5779
+1741637335289-c99652d3155f.webp  https://images.unsplash.com/photo-1741637335289-c99652d3155f
+1745847768367-893e989d3a98.webp  https://images.unsplash.com/photo-1745847768367-893e989d3a98
+1745848413060-0827ec268cda.webp  https://images.unsplash.com/photo-1745848413060-0827ec268cda
+1753351052363-53ce102830eb.webp  https://images.unsplash.com/photo-1753351052363-53ce102830eb
+1755474897404-006834b70103.webp  https://images.unsplash.com/photo-1755474897404-006834b70103
+1758518727613-00192aed759b.webp  https://images.unsplash.com/photo-1758518727613-00192aed759b
+1758518727707-b023e285b709.webp  https://images.unsplash.com/photo-1758518727707-b023e285b709
+1758518727929-4506fc031e1c.webp  https://images.unsplash.com/photo-1758518727929-4506fc031e1c
+1758518731462-d091b0b4ed0d.webp  https://images.unsplash.com/photo-1758518731462-d091b0b4ed0d
+1758520145090-581ad6571c30.webp  https://images.unsplash.com/photo-1758520145090-581ad6571c30
+1758523670969-dd1b1254062d.webp  https://images.unsplash.com/photo-1758523670969-dd1b1254062d
+1758524944006-ba8116008496.webp  https://images.unsplash.com/photo-1758524944006-ba8116008496
+1758531491352-7887c1fe45b3.webp  https://images.unsplash.com/photo-1758531491352-7887c1fe45b3
+1758773263238-1989d0cc788c.webp  https://images.unsplash.com/photo-1758773263238-1989d0cc788c
+1758874385215-c86fe62b446f.webp  https://images.unsplash.com/photo-1758874385215-c86fe62b446f
+1759261294980-8b717bd531f2.webp  https://images.unsplash.com/photo-1759261294980-8b717bd531f2
+1762427354051-a9bdb181ae3b.webp  https://images.unsplash.com/photo-1762427354051-a9bdb181ae3b
+1762427354566-2b6902a9fd06.webp  https://images.unsplash.com/photo-1762427354566-2b6902a9fd06
+1764983255241-3768b4df0c57.webp  https://images.unsplash.com/photo-1764983255241-3768b4df0c57
+1766066014237-00645c74e9c6.webp  https://images.unsplash.com/photo-1766066014237-00645c74e9c6
+1768055104895-e6185762f2a9.webp  https://images.unsplash.com/photo-1768055104895-e6185762f2a9
+1772588627373-729b0f47e5bb.webp  https://images.unsplash.com/photo-1772588627373-729b0f47e5bb
+1773332585687-85beb4da71ab.webp  https://images.unsplash.com/photo-1773332585687-85beb4da71ab
+1775163024488-e88e4a71179f.webp  https://images.unsplash.com/photo-1775163024488-e88e4a71179f
+1779444480542-959afceec330.webp  https://images.unsplash.com/photo-1779444480542-959afceec330
+1781559818983-c32838ee3d55.webp  https://images.unsplash.com/photo-1781559818983-c32838ee3d55
+1787676173109-14bcc4164be8.webp  https://images.unsplash.com/photo-1787676173109-14bcc4164be8
+1789500574577-76a15bdc9d29.webp  https://images.unsplash.com/photo-1789500574577-76a15bdc9d29
+1790856206683-9d206b990ee8.webp  https://images.unsplash.com/photo-1790856206683-9d206b990ee8
+1791472656433-abfd32394f6d.webp  https://images.unsplash.com/photo-1791472656433-abfd32394f6d
+1515868769-ad822a0c67e9.webp  https://images.unsplash.com/photo-1515868769-ad822a0c67e9
+1542382257-80dedb725088.webp  https://images.unsplash.com/photo-1542382257-80dedb725088
+1543962226-818f4301073f.webp  https://images.unsplash.com/photo-1543962226-818f4301073f
+1553619948-505cc1cdc320.webp  https://images.unsplash.com/photo-1553619948-505cc1cdc320
+1560221328-12fe60f83ab8.webp  https://images.unsplash.com/photo-1560221328-12fe60f83ab8
+delivery-envelope.webp  user-supplied edit of 1758523670969-dd1b1254062d (envelope with RemitLand logo), 6 Nov 2026
+newcomers-envelope.webp  user-supplied edit (woman at door, RemitLand envelope with banknotes), used as supplied, ungraded, 8 Nov 2026; replaces 1758523670969-dd1b1254062d on Students & newcomers (v2 only)
+newcomers-envelope.webp also used on Personal, "Currency to your door." (8 Nov 2026); delivery-envelope.webp retired to design-src/
+1758273706129-8f9be5e2dce4.webp  https://images.unsplash.com/photo-1758273706129-8f9be5e2dce4 (Vitaly Gariev, video call by the window; IMT hero)
+1775214593099-322805de2958.webp  https://images.unsplash.com/photo-1775214593099-322805de2958 (Mario Scheibl, plane window at dusk; IMT trust band)
+1785053370851-e64cbb6343bc.webp  https://images.unsplash.com/photo-1785053370851-e64cbb6343bc (MBA studio, woman at window table over the city; IMT "Money moving both ways.")
+1644895985299-245dddecef9a.webp  https://images.unsplash.com/photo-1644895985299-245dddecef9a (Chris Lynch, man in yellow hoodie with phone at a window table; IMT "Transfer status")
+1704740495316-df2bd529aa21.webp  https://images.unsplash.com/photo-1704740495316-df2bd529aa21 (Marius Partl, Toronto skyline at night across the water; Electronic FX hero)
+1713461983836-de0a45009424.webp  https://images.unsplash.com/photo-1713461983836-de0a45009424 (Jakub Zerdzicki, trading screen with charts and calculator; Live FX Rates hero)
+1753164597612-5e71b83fda91.webp  https://images.unsplash.com/photo-1753164597612-5e71b83fda91 (Vitaly Gariev, designer on the phone at her laptop in her studio; Business Payments hero)
+1787532378729-fe4241197405.webp  https://images.unsplash.com/photo-1787532378729-fe4241197405 (Gylain Omer, man in a blue suit signing at his desk; Invoice Settlement hero)
+1758876204763-5b346b174d0e.webp  https://images.unsplash.com/photo-1758876204763-5b346b174d0e (Vitaly Gariev, man reviewing a chart printout at his laptop; AI Intelligence Tool hero)
+1713946598391-ebf4255cdd64.webp  https://images.unsplash.com/photo-1713946598391-ebf4255cdd64 (Vitaly Gariev, man checking a receipt against his phone at a laptop; Accounting hero)
+1593427995298-cad6731716d8.webp  https://images.unsplash.com/photo-1593427995298-cad6731716d8 (Klim Musalimov, dark tower at night; trust band)
+1783086558462-bdad0477fbd4.webp  https://images.unsplash.com/photo-1783086558462-bdad0477fbd4 (Jack Sparrow, skyscraper with lit windows at night; trust band)
+1771167220057-5e095b7a1bd2.webp  https://images.unsplash.com/photo-1771167220057-5e095b7a1bd2 (Popelier Jens, building facade at night with streetlights; trust band)
+1769968296454-d1667b0f6684.webp  https://images.unsplash.com/photo-1769968296454-d1667b0f6684 (Maksim Shutov, geometric facade lit at night; trust band)
+1778071118627-877aecba1b0c.webp  https://images.unsplash.com/photo-1778071118627-877aecba1b0c (Ben Kim, building with glowing windows at night; trust band)
+1783261393415-f67e82a8ee60.webp  https://images.unsplash.com/photo-1783261393415-f67e82a8ee60 (Ahmed Alghali, geometric roof lit at night; trust band)
+1734509695636-cae8c047e88e.webp  https://images.unsplash.com/photo-1734509695636-cae8c047e88e (Masoud Mostafaei, woman with a coffee checking her phone by a cafe window; Electronic FX feature)
+1773266110858-acb9b6c43b15.webp  https://images.unsplash.com/photo-1773266110858-acb9b6c43b15 (Daniel, live market data board seen through glass; Electronic FX band)
+1553697388-94e804e2f0f6.webp  https://images.unsplash.com/photo-1553697388-94e804e2f0f6 (Spencer Davis, two travellers holding up passports in a city square; Foreign Bank Notes feature)
+1579170053380-58064b2dee67.webp  https://images.unsplash.com/photo-1579170053380-58064b2dee67 (Markus Spiske, euro banknotes in an envelope on a wooden table; Foreign Bank Notes sell-back feature)
+1530469525856-cf37954301f7.webp  https://images.unsplash.com/photo-1530469525856-cf37954301f7 (Blake Guidry, passport against an airplane window; Foreign Bank Notes trust band)
+1758524052101-db20bc203b41.webp  https://images.unsplash.com/photo-1758524052101-db20bc203b41 (Vitaly Gariev, grower checking her tablet in a greenhouse; Multi-Currency Wallet band)
+1758518731706-be5d5230e5a5.webp  https://images.unsplash.com/photo-1758518731706-be5d5230e5a5 (Vitaly Gariev, business team working together in a modern office; Stablecoin services)
+1630487656049-6db93a53a7e9.webp  https://images.unsplash.com/photo-1630487656049-6db93a53a7e9 (Andreea Avramescu, four people reviewing documents at a wooden table; Multi-Currency Accounts services)
+1710981911237-4cb150016072.webp  https://images.unsplash.com/photo-1710981911237-4cb150016072 (David Trinks, brass bolt work and dial of a vintage bank vault door; Multi-Currency Wallet trust and security)
+1768055104929-cf2317674a80.webp  https://images.unsplash.com/photo-1768055104929-cf2317674a80 (Jakub Żerdzicki, analyst marking rate charts on a tablet in front of trading screens; FX & Liquidity Solutions services)
+1770013413878-2530e2c3d82b.webp  https://images.unsplash.com/photo-1770013413878-2530e2c3d82b (Rifki Kurniawan, woman checking an order on her phone beside parcels; E-commerce hero)
+1764664035133-0d2ca12016dd.webp  https://images.unsplash.com/photo-1764664035133-0d2ca12016dd (Detail .co, camera, monitor and microphone set up for recording; Digital Creators band)
+1787647559700-529fab8e431c.webp  https://images.unsplash.com/photo-1787647559700-529fab8e431c (Vitaly Gariev, team collaborating in a colourful studio; Professional Services hero)
+1536300099515-6c61b290b654.webp  https://images.unsplash.com/photo-1536300099515-6c61b290b654 (Joseph Frank, man working with a laptop and phone by a window; Freelancers hero)
+1687422808248-f807f4ea2a2e.webp  https://images.unsplash.com/photo-1687422808248-f807f4ea2a2e (Ali Mkumbwa, shop owner in an apron checking his phone at the counter; Startups & Small Businesses hero)
+1492462543947-040389c4a66c.webp  https://images.unsplash.com/photo-1492462543947-040389c4a66c (Yingchou Han, student with a backpack smiling on a busy city street; Students & Newcomers hero)
+1786852448829-fc4277e70a5d.webp  https://images.unsplash.com/photo-1786852448829-fc4277e70a5d (Preston A Larimer, traveller with a backpack at an airport departures board; Travellers hero)
+1677594334053-afe4b41aa0a3.webp  https://images.unsplash.com/photo-1677594334053-afe4b41aa0a3 (The Jopwell Collection, two students walking toward a university building; Students & Newcomers feature)
+1664277497084-92c27082bc08.webp  https://images.unsplash.com/photo-1664277497084-92c27082bc08 (Videodeck .co, creator on a studio set with cameras and lights; Digital Creators hero)
+1752170080773-fed7758395c3.webp  https://images.unsplash.com/photo-1752170080773-fed7758395c3 (Paolo Resteghini, three colleagues working and laughing together; Professional Services band)
+1691591765923-3bd6f12f4209.webp  https://images.unsplash.com/photo-1691591765923-3bd6f12f4209 (Elijah Mears, container ship under port cranes; Import, Export & Trade band)
+1543269866-487350d6fa5e.webp  https://images.unsplash.com/photo-1543269866-487350d6fa5e (Brooke Cagle, woman working on a laptop on a sofa at home; Freelancers band)
+1759272840538-ae4b07214c71.webp  https://images.unsplash.com/photo-1759272840538-ae4b07214c71 (Haris Illahi, shipping containers stacked at a busy port at sunset; Import, Export & Trade hero)
+1785140629289-907350b7e3bb.webp  https://images.unsplash.com/photo-1785140629289-907350b7e3bb (Invest Europe, hands pointing at charts in a printed report; Import, Export & Trade feature)
+1580048915913-4f8f5cb481c4.webp  https://images.unsplash.com/photo-1580048915913-4f8f5cb481c4 (Omid Armin, hand holding euro and US dollar banknotes on teal; Travellers feature)
+1638482856830-16b0e15fcf2c.webp  https://images.unsplash.com/photo-1638482856830-16b0e15fcf2c (Tai Bui, developer working in front of two monitors of code; Fintech Companies services)
+1791472656672-79d47c383e94.webp  https://images.unsplash.com/photo-1791472656672-79d47c383e94 (GB The Green Brand, three people in a meeting at a dark table in a sunlit office; Financial Institutions services)
+1769251971680-005dfa536f07.webp  https://images.unsplash.com/photo-1769251971680-005dfa536f07 (Mara F, Earth from space at night with city lights; Cross-Border Payouts hero background)
+1703100832089-ae79c6f51f88.webp  https://images.unsplash.com/photo-1703100832089-ae79c6f51f88 (BoliviaInteligente, spiral of golden light points on black; Stablecoin hero background)
+1605692901164-38d75ee3e2fc.webp  https://images.unsplash.com/photo-1605692901164-38d75ee3e2fc (jani hoang, gold-lit tower seen from below at night; Multi-Currency Accounts hero background)
+1759956445479-c436a50d9e59.webp  https://images.unsplash.com/photo-1759956445479-c436a50d9e59 (MARIOLA GROBELSKA, streaks of golden light on black; FX & Liquidity hero background)
+1648839892486-e8ec8fdfbde2.webp  https://images.unsplash.com/photo-1648839892486-e8ec8fdfbde2 (Attila Ataner, skyscrapers at night seen from below; Financial Institutions hero background)
+1755416943037-63e0dcb93ae4.webp  https://images.unsplash.com/photo-1755416943037-63e0dcb93ae4 (mark wang, aerial view of a roundabout at night with light trails; Fintech Companies hero background)
+1506606401543-2e73709cebb4.webp  https://images.unsplash.com/photo-1506606401543-2e73709cebb4 (Zac Ong, light trails on a highway before a city skyline at dusk; Accounting & Reconciliation trust band)
+1764795850513-fa8a469a4600.webp  https://images.unsplash.com/photo-1764795850513-fa8a469a4600 (Cova Software, woman with a tablet checking stock on shelves; E-commerce feature)
+# Nov 9 no-logo pass (user: no logos of other brands inside the images); swaps live in vite.nologo.mjs
+1769144256207-bc4bb75b29db.webp  https://images.unsplash.com/photo-1769144256207-bc4bb75b29db (aerial view of a container ship at a port; Business Payments band)
+1772466104938-d9e6b6197cdb.webp  https://images.unsplash.com/photo-1772466104938-d9e6b6197cdb (traveller on the phone by terminal signs; Travellers band)
+1549654501-5d270e56e92c.webp  https://images.unsplash.com/photo-1549654501-5d270e56e92c (aircraft wing at dusk; Travellers hero)
+1764865988307-a7abe207fa1d.webp  https://images.unsplash.com/photo-1764865988307-a7abe207fa1d (US dollar and euro banknotes; Exchange Rates feature)
+1769355104335-acef3aa4c9b6.webp  https://images.unsplash.com/photo-1769355104335-acef3aa4c9b6 (boxes and packaging on pallets; E-commerce feature)
+1501324682324-0d8d7c4b9706.webp  https://images.unsplash.com/photo-1501324682324-0d8d7c4b9706 (glass tower from below; Partnerships tile)
+1781888695918-815572e954d7.webp  https://images.unsplash.com/photo-1781888695918-815572e954d7 (woman writing at her desk; Professional Services feature)
+1543269664-56d93c1b41a6.webp  https://images.unsplash.com/photo-1543269664-56d93c1b41a6 (woman with a tablet at a table; Multi-Currency Wallet feature)
+1763831781185-2290dd2ad87f.webp  https://images.unsplash.com/photo-1763831781185-2290dd2ad87f (city skyline at night; Multi-Currency Accounts card)
+1642522029691-029b5a432954.webp  https://images.unsplash.com/photo-1642522029691-029b5a432954 (two people reviewing a document; Professional Services feature)
+1624555130296-e551faf8969b.webp  https://images.unsplash.com/photo-1624555130296-e551faf8969b (team around a meeting table; Professional Services feature)
+1758612896978-32142fa02e93.webp  https://images.unsplash.com/photo-1758612896978-32142fa02e93 (grandfather and grandson with a tablet; IMT band)
+1680034976850-129b4a07be56.webp  https://images.unsplash.com/photo-1680034976850-129b4a07be56 (hands wrapping a parcel; Startups feature)
+1784923648367-a9cccc94f1ce.webp  https://images.unsplash.com/photo-1784923648367-a9cccc94f1ce (classical columns from below; FX & Liquidity card)
+1780246031803-023f065b5118.webp  https://images.unsplash.com/photo-1780246031803-023f065b5118 (handwritten ledger and quill; Invoice Settlement background)
+1709701576120-7c15eaff1fcb.webp  https://images.unsplash.com/photo-1709701576120-7c15eaff1fcb (woman with phone on a city street; Partnerships tile)
+1508404999913-79a3a2e75437.webp  https://images.unsplash.com/photo-1508404999913-79a3a2e75437 (container port at night; Import, Export & Trade band)
+1484863137850-59afcfe05386.webp  https://images.unsplash.com/photo-1484863137850-59afcfe05386 (freelancer at a window bench; Freelancers feature)
+1566254488277-aebfe9ebb6a8.webp  https://images.unsplash.com/photo-1566254488277-aebfe9ebb6a8 (round bank vault door; Multi-Currency Wallet feature)
+1773146916231-e6aeae932080.webp  https://images.unsplash.com/photo-1773146916231-e6aeae932080 (maker at her studio desk; AI Invoice Tool feature)
+1642522029686-5485ea7e6042.webp  https://images.unsplash.com/photo-1642522029686-5485ea7e6042 (man on a call with papers; AI Invoice Tool feature)
+1758873268631-fa944fc5cad2.webp  https://images.unsplash.com/photo-1758873268631-fa944fc5cad2 (four colleagues in a studio; Professional Services band)
+1778403393898-ef84e5815cc9.webp  https://images.unsplash.com/photo-1778403393898-ef84e5815cc9 (harbour cranes at sunset; Import, Export & Trade hero)
+1782274265689-4f10a91d4abb.webp  https://images.unsplash.com/photo-1782274265689-4f10a91d4abb (podcast studio; Digital Creators band)
+1626863905121-3b0c0ed7b94c.webp  https://images.unsplash.com/photo-1626863905121-3b0c0ed7b94c (support agents with headsets; Help feature)
+1758073519996-6d3c63b4922c.webp  https://images.unsplash.com/photo-1758073519996-6d3c63b4922c (glowing particle wave; Electronic FX band)
+1523380262778-076eb862d38f.webp  https://images.unsplash.com/photo-1523380262778-076eb862d38f (desk lamp over a dark desk; AI Invoice Tool band)
+1789130963347-cc572f0e9be0.webp  https://images.unsplash.com/photo-1789130963347-cc572f0e9be0 (warehouse aisle with a trolley; Business Payments feature)
+1500110192037-6857e4903521.webp  https://images.unsplash.com/photo-1500110192037-6857e4903521 (tower rising into fog; Business Payments trust band)
+# Nov 9 Guides & Insights covers (nature photos with people on phones: user asked for 3-4 of these)
+1709534486708-fb8f94150d0a.webp  https://images.unsplash.com/photo-1709534486708-fb8f94150d0a (calculator over printed charts; blog: comparing quotes)
+1642092445920-37a5dbaeb774.webp  https://images.unsplash.com/photo-1642092445920-37a5dbaeb774 (Canadian banknotes; blog: comparing USD to CAD options)
+1641907176753-87719e49db56.webp  https://images.unsplash.com/photo-1641907176753-87719e49db56 (woman on a pebble beach using her phone; blog: USD to CAD checklist)
+1635347653216-ef071a8a6cfa.webp  https://images.unsplash.com/photo-1635347653216-ef071a8a6cfa (woman smiling at her phone among autumn trees; blog: money transfer app)
+1627398242454-45a1465c2479.webp  https://images.unsplash.com/photo-1627398242454-45a1465c2479 (code on a dark screen; blog: payment API access)
+1652608243094-c1f798ff9a42.webp  https://images.unsplash.com/photo-1652608243094-c1f798ff9a42 (man working on a laptop on rocks above a bay; blog: remote work paid in USD)
+1768207450151-30c0bf8e8091.webp  https://images.unsplash.com/photo-1768207450151-30c0bf8e8091 (coin stacks rising; blog: five cost details)
+1763729805496-b5dbf7f00c79.webp  https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79 (hands signing a document; blog: paying contractors)
+1780584523935-8439117353c8.webp  https://images.unsplash.com/photo-1780584523935-8439117353c8 (man with phone by a mountain lake; blog: freelancers and USD)
+1705948734578-54b4e4dbf443.webp  https://images.unsplash.com/photo-1705948734578-54b4e4dbf443 (coin stack on a reflective table; blog: transfer fees)
+1689732888407-310424e3a372.webp  https://images.unsplash.com/photo-1689732888407-310424e3a372 (candlestick FX chart on a dark screen; FX & Liquidity hero background, replaces gold light streaks)
+fx-summit.webp  user-supplied (Nov 9): group on a mountain summit at dusk; FX & Liquidity hero background, low opacity and darkened
+1789867718426-2c5b902c8acd.webp  https://images.unsplash.com/photo-1789867718426-2c5b902c8acd (friends filming the CN Tower skyline on a phone at night; Toronto Retail hero, user asked to change it)
+1757074757417-277a22105bc0.webp  https://images.unsplash.com/photo-1757074757417-277a22105bc0 (Canadian passport beside a leather wallet; Travel Money booking card, user asked for a Canadian passport)
+1632760520626-19eb3883cf17.webp  https://images.unsplash.com/photo-1632760520626-19eb3883cf17 (looking up at lit towers at dusk; Trust and Security hero)
+1582139329536-e7284fece509.webp  https://images.unsplash.com/photo-1582139329536-e7284fece509 (steel vault door, black and white; Trust and Security, safeguarding)
+1667453466805-75bbf36e8707.webp  https://images.unsplash.com/photo-1667453466805-75bbf36e8707 (fingerprint set-up on a phone at a desk; Trust and Security, protecting information)
+1613059488547-0fc691db5231.webp  https://images.unsplash.com/photo-1613059488547-0fc691db5231 (Parliament Hill, Ottawa; Trust and Security, compliance)
+1764083267311-8a2f37838051.webp  https://images.unsplash.com/photo-1764083267311-8a2f37838051 (dark glass facade; Trust and Security, our approach band)
+1606814540563-5c02d62fd409.webp  https://images.unsplash.com/photo-1606814540563-5c02d62fd409 (fibre-optic strands glowing on black; Trust and Security, AWS band)
+1778790328100-ae6637234c20.webp  https://images.unsplash.com/photo-1778790328100-ae6637234c20 (small boat crossing a misty fjord; Trust and Security, secure transactions; user asked for nature)
+1660796334912-8ce8e9c2cff0.webp  https://images.unsplash.com/photo-1660796334912-8ce8e9c2cff0 (craftsman at a workbench; About, Canadian identity)
+1761839256602-0e28a5ab928d.webp  https://images.unsplash.com/photo-1761839256602-0e28a5ab928d (two friends laughing in a green park, Land O'Lakes Inc.; Multi-Currency Wallet, Confidence in every exchange)
+1750056393331-82e69d28c9d9.webp  https://images.unsplash.com/photo-1750056393331-82e69d28c9d9 (hands holding up a laptop with a blank screen, Lorin Both; Multi-Currency Wallet, business account loop)
