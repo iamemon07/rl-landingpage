@@ -1,0 +1,1 @@
+import{Sn as e,bn as t}from"./App-tGZucorS.js";import{J as n,X as r,Y as i}from"./kit-cnetYkJT.js";var a=e(t(),1);function o(){!i.current&&n();let[e]=(0,a.useState)(r.current);return e}export{o as t};
