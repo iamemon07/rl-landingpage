@@ -1,7 +1,7 @@
 === RemitLand Site ===
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 2.7.54
+Stable tag: 2.7.55
 License: GPLv2 or later
 
 Puts the RemitLand website (homepage and every page, the new design) on this WordPress site, exactly as designed, with live rates from the RemitLand Rates plugin.
@@ -27,6 +27,10 @@ Puts the RemitLand website (homepage and every page, the new design) on this Wor
 * If a caching or optimisation plugin is used (WP Rocket, LiteSpeed Cache, Autoptimize...), clear its cache after updating. The design's scripts are already marked to be skipped by JavaScript optimisers, and the rates re-check themselves right after a cached page loads.
 
 == Changelog ==
+
+= 2.7.55 =
+* Bank Notes calculators: the mouse pointer now turns into a hand over Pick up, like the other buttons. It stays an arrow while Pick up is disabled.
+* The changed stylesheet has a new file name, so browsers and CDNs that cached the old one load the fix.
 
 = 2.7.54 =
 * Bank Notes calculators: Home Delivery is now the same height and width as Pick up and sits level with it (on the Toronto page it used to be taller and drop below Pick up).
