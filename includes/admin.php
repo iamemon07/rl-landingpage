@@ -178,6 +178,19 @@ function rls_admin_page() {
 			}
 			?>
 		</p>
+		<p style="max-width:820px">
+			<?php
+			// Bank Notes rates, pairs and order limits come from the RemitLand API, not from RemitLand Rates (2.7.56).
+			$rls_src = rls_notes_api_source();
+			if ( 'constant' === $rls_src ) {
+				echo '<strong>Bank Notes rates and limits:</strong> ' . esc_html( rls_notes_api() ) . ' (set in wp-config.php as RLS_NOTES_API).';
+			} elseif ( 'banknotes' === $rls_src ) {
+				echo '<strong>Bank Notes rates and limits:</strong> ' . esc_html( rls_notes_api() ) . ', from the API address in <a href="' . esc_url( admin_url( 'options-general.php?page=remitland-banknotes' ) ) . '">Settings → RemitLand Bank Notes</a>.';
+			} else {
+				echo '<strong style="color:#b32d2e">Bank Notes rates and limits: no API address set.</strong> Set it in <a href="' . esc_url( admin_url( 'options-general.php?page=remitland-banknotes' ) ) . '">Settings → RemitLand Bank Notes</a> (or RLBN_API_BASE in wp-config.php). Until then the Bank Notes calculators show no rates.';
+			}
+			?>
+		</p>
 
 		<h2 style="margin-top:32px">Contact form</h2>
 		<p>Requests sent from the Contact page are saved under <a href="<?php echo esc_url( admin_url( 'edit.php?post_type=rls_message' ) ); ?>">RemitLand Site → Messages</a> and emailed to:</p>

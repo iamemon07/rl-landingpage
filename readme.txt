@@ -1,13 +1,14 @@
 === RemitLand Site ===
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 2.7.55
+Stable tag: 2.7.56
 License: GPLv2 or later
 
 Puts the RemitLand website (homepage and every page, the new design) on this WordPress site, exactly as designed, with live rates from the RemitLand Rates plugin.
 
 == How to use ==
 1. Make sure RemitLand Rates is installed and active, and that Settings → RemitLand Rates points to the live CRM.
+   Bank Notes rates and order limits come from the API address in Settings → RemitLand Bank Notes (or RLBN_API_BASE in wp-config.php); there is no built-in address.
 2. Plugins → Add New → Upload Plugin → choose remitland-site.zip → Install. If RemitLand Site is already installed, choose "Replace current with uploaded".
 3. Activate (a fresh install) or open any dashboard page (an update). The site goes live right away: every page is published with the design and the homepage becomes the front page.
 4. RemitLand Site → Pages lists every page with its address, and shows whether live rates are connected.
@@ -27,6 +28,12 @@ Puts the RemitLand website (homepage and every page, the new design) on this Wor
 * If a caching or optimisation plugin is used (WP Rocket, LiteSpeed Cache, Autoptimize...), clear its cache after updating. The design's scripts are already marked to be skipped by JavaScript optimisers, and the rates re-check themselves right after a cached page loads.
 
 == Changelog ==
+
+= 2.7.56 =
+* Bank Notes rates, currencies and order limits (for example "The minimum order is USD 502.") no longer come from a built-in dev address. They are read from the API address set in Settings → RemitLand Bank Notes (or RLBN_API_BASE in wp-config.php), the same back-end the booking uses. RLS_NOTES_API in wp-config.php still overrides it.
+* With no API address set, the Bank Notes calculators show no rates instead of another environment's.
+* The cached rates are kept per API address and cleared when the Bank Notes settings are saved, so a new address shows at once.
+* The dashboard (Live rates) shows which address the Bank Notes rates come from.
 
 = 2.7.55 =
 * Bank Notes calculators: the mouse pointer now turns into a hand over Pick up, like the other buttons. It stays an arrow while Pick up is disabled.

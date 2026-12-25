@@ -40,10 +40,28 @@ function rls_rates_data() {
 	return $data;
 }
 
-/** The bank notes API (public, no key). Dev address by default; set RLS_NOTES_API in wp-config.php for production. */
+/**
+ * The bank notes API (public, no key): {API address}/banknote/public/getExchangePairs. No built-in address (2.7.56):
+ * the API address is the one set in Settings → RemitLand Bank Notes (or RLBN_API_BASE in wp-config.php), the same
+ * back-end the booking talks to, so one setting moves both. RLS_NOTES_API in wp-config.php still overrides it with
+ * a full URL. '' when none is set: the site then shows no Bank Notes rates rather than another environment's.
+ */
 function rls_notes_api() {
-	$url = defined( 'RLS_NOTES_API' ) ? RLS_NOTES_API : 'https://rl-api.primepay24.com/api/banknote/public/getExchangePairs';
-	return (string) apply_filters( 'rls_notes_api', $url );
+	if ( defined( 'RLS_NOTES_API' ) ) {
+		$url = (string) RLS_NOTES_API;
+	} else {
+		$base = function_exists( 'rlbn_api_base' ) ? (string) rlbn_api_base() : '';
+		$url  = '' !== $base ? untrailingslashit( $base ) . '/banknote/public/getExchangePairs' : '';
+	}
+	return trim( (string) apply_filters( 'rls_notes_api', $url ) );
+}
+
+/** Where the Bank Notes rates come from, for the admin screen: 'constant', 'banknotes' or '' (not set). */
+function rls_notes_api_source() {
+	if ( defined( 'RLS_NOTES_API' ) ) {
+		return 'constant';
+	}
+	return function_exists( 'rlbn_api_base' ) && '' !== (string) rlbn_api_base() ? 'banknotes' : '';
 }
 
 /**
@@ -53,12 +71,18 @@ function rls_notes_api() {
  * that direction out. Kept for a minute; the last good copy (a day) covers a short outage of the API.
  */
 function rls_notes_rows() {
-	$rows = get_transient( 'rls_notes_rows' );
+	$api = rls_notes_api();
+	if ( '' === $api ) {
+		return array();
+	}
+	// Both copies are kept per API address, so rows read from one environment are never shown once it changes.
+	$key  = 'rls_notes_rows_' . md5( $api );
+	$rows = get_transient( $key );
 	if ( is_array( $rows ) ) {
 		return $rows;
 	}
 	$res = wp_remote_post(
-		rls_notes_api(),
+		$api,
 		array(
 			'timeout' => 8,
 			'headers' => array( 'Content-Type' => 'application/json', 'Accept' => 'application/json' ),
@@ -140,11 +164,11 @@ function rls_notes_rows() {
 		}
 	}
 	if ( $rows ) {
-		set_transient( 'rls_notes_rows', $rows, MINUTE_IN_SECONDS );
-		set_transient( 'rls_notes_rows_last', $rows, DAY_IN_SECONDS );
+		set_transient( $key, $rows, MINUTE_IN_SECONDS );
+		set_transient( $key . '_last', $rows, DAY_IN_SECONDS );
 		return $rows;
 	}
-	$last = get_transient( 'rls_notes_rows_last' );
+	$last = get_transient( $key . '_last' );
 	return is_array( $last ) ? $last : array();
 }
 
@@ -210,11 +234,21 @@ function rls_rates_status() {
 	);
 }
 
-/** A new CRM address, token or branch in Settings → RemitLand Rates takes effect on the site at once. */
+/**
+ * A new CRM address, token or branch in Settings → RemitLand Rates, or a new API address in Settings → RemitLand
+ * Bank Notes, takes effect on the site at once. The two un-keyed copies up to 2.7.55 are removed as well.
+ */
 add_action( 'update_option_rl_rates_settings', 'rls_rates_flush' );
 add_action( 'add_option_rl_rates_settings', 'rls_rates_flush' );
+add_action( 'update_option_rlbn_settings', 'rls_rates_flush' );
+add_action( 'add_option_rlbn_settings', 'rls_rates_flush' );
 function rls_rates_flush() {
 	delete_transient( 'rls_rates_cache' );
 	delete_transient( 'rls_notes_rows' );
+	delete_transient( 'rls_notes_rows_last' );
+	$api = rls_notes_api();
+	if ( '' !== $api ) {
+		delete_transient( 'rls_notes_rows_' . md5( $api ) );
+	}
 }
 
