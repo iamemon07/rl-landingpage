@@ -192,6 +192,16 @@ function rls_admin_page() {
 			?>
 		</p>
 
+		<p style="max-width:820px">
+			<?php
+			if ( '' !== rls_app_url() ) {
+				echo '<strong>Sign In / Open Account:</strong> ' . esc_html( rls_app_url() ) . ( defined( 'RLS_APP_URL' ) ? ' (set in wp-config.php as RLS_APP_URL).' : ', from the App address in <a href="' . esc_url( admin_url( 'options-general.php?page=remitland-banknotes' ) ) . '">Settings → RemitLand Bank Notes</a>.' );
+			} else {
+				echo '<strong style="color:#b32d2e">Sign In / Open Account: no app address set.</strong> Set the App address in <a href="' . esc_url( admin_url( 'options-general.php?page=remitland-banknotes' ) ) . '">Settings → RemitLand Bank Notes</a> (or RLS_APP_URL in wp-config.php). Until then those buttons go to the Contact page.';
+			}
+			?>
+		</p>
+
 		<h2 style="margin-top:32px">Contact form</h2>
 		<p>Requests sent from the Contact page are saved under <a href="<?php echo esc_url( admin_url( 'edit.php?post_type=rls_message' ) ); ?>">RemitLand Site → Messages</a> and emailed to:</p>
 		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
@@ -202,7 +212,7 @@ function rls_admin_page() {
 		</form>
 
 		<h2 style="margin-top:32px" id="rls-booking">Bank notes booking</h2>
-		<p style="max-width:820px">Online booking of foreign bank notes without an account (CAD to foreign cash, up to CAD 3,000). The process itself is the separate <strong>RemitLand Booking</strong> plugin; these two switches control it.</p>
+		<p style="max-width:820px">Online booking of foreign bank notes without an account (CAD to foreign cash; the amount limits come from the bank notes API). The process itself is the separate <strong>RemitLand Booking</strong> plugin; these two switches control it.</p>
 		<?php if ( function_exists( 'rlb_status' ) ) : ?>
 			<?php $rls_bk = rlb_status(); ?>
 			<p style="max-width:820px"><strong style="color:<?php echo $rls_bk['ok'] ? '#1a7f37' : '#b32d2e'; ?>"><?php echo $rls_bk['ok'] ? 'RemitLand Booking is active.' : 'RemitLand Booking needs attention.'; ?></strong> <?php echo esc_html( $rls_bk['text'] ); ?></p>

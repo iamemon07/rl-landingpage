@@ -253,6 +253,9 @@ function rls_print_app() {
 		'preview'     => rls_is_preview(),
 		'map'         => (object) rls_live_map(),
 		'rest'        => rest_url( 'remitland/v1/contact' ),
+		// web app links (Sign In, Open Account): from the settings, never built in (2.7.58)
+		'app'         => rls_app_link(),
+		'appSignIn'   => rls_app_link( '/auth/sign-in' ),
 		'rates'       => rls_rates_data(),
 		'ratesUrl'    => rls_rates_url(),
 		'banks'       => rls_banks_public(),

@@ -1,13 +1,14 @@
 === RemitLand Site ===
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 2.7.56
+Stable tag: 2.7.59
 License: GPLv2 or later
 
 Puts the RemitLand website (homepage and every page, the new design) on this WordPress site, exactly as designed, with live rates from the RemitLand Rates plugin.
 
 == How to use ==
 1. Make sure RemitLand Rates is installed and active, and that Settings → RemitLand Rates points to the live CRM.
+   Sign In and Open Account go to the App address in Settings → RemitLand Bank Notes (or RLS_APP_URL in wp-config.php); empty, they go to the Contact page.
    Bank Notes rates and order limits come from the API address in Settings → RemitLand Bank Notes (or RLBN_API_BASE in wp-config.php); there is no built-in address.
 2. Plugins → Add New → Upload Plugin → choose remitland-site.zip → Install. If RemitLand Site is already installed, choose "Replace current with uploaded".
 3. Activate (a fresh install) or open any dashboard page (an update). The site goes live right away: every page is published with the design and the homepage becomes the front page.
@@ -28,6 +29,17 @@ Puts the RemitLand website (homepage and every page, the new design) on this Wor
 * If a caching or optimisation plugin is used (WP Rocket, LiteSpeed Cache, Autoptimize...), clear its cache after updating. The design's scripts are already marked to be skipped by JavaScript optimisers, and the rates re-check themselves right after a cached page loads.
 
 == Changelog ==
+
+= 2.7.59 =
+* Dashboard: the Bank notes booking text no longer mentions a CAD 3,000 cap; the amount limits come from the bank notes API.
+
+= 2.7.58 =
+* Sign In and Open Account no longer go to a built-in app address. They use the App address in Settings → RemitLand Bank Notes (or RLS_APP_URL in wp-config.php); with none set they go to the Contact page. The dashboard shows which address is used.
+* The changed scripts have new file names, so browsers and CDNs that cached the old ones load the fix.
+
+= 2.7.57 =
+* Bank Notes calculators: the red minimum / maximum strip ("The minimum order is USD 502." / "To book rates for amounts over … please contact us") now always shows when the amount is outside the pair's BaseMinAmount / BaseMaxAmount from the bank notes API, as in the app. It used to show only while the Bank Notes booking was switched on.
+* The changed scripts have new file names, so browsers and CDNs that cached the old ones load the fix.
 
 = 2.7.56 =
 * Bank Notes rates, currencies and order limits (for example "The minimum order is USD 502.") no longer come from a built-in dev address. They are read from the API address set in Settings → RemitLand Bank Notes (or RLBN_API_BASE in wp-config.php), the same back-end the booking uses. RLS_NOTES_API in wp-config.php still overrides it.

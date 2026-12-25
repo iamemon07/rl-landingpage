@@ -56,6 +56,25 @@ function rls_notes_api() {
 	return trim( (string) apply_filters( 'rls_notes_api', $url ) );
 }
 
+/**
+ * RemitLand web app address for Sign In / Open Account (2.7.58): RLS_APP_URL in wp-config.php, else the App address
+ * in Settings → RemitLand Bank Notes (or RLBN_APP_URL). '' when none is set: no built-in address.
+ */
+function rls_app_url() {
+	if ( defined( 'RLS_APP_URL' ) ) {
+		$url = (string) RLS_APP_URL;
+	} else {
+		$url = function_exists( 'rlbn_app_url' ) ? (string) rlbn_app_url() : '';
+	}
+	return untrailingslashit( trim( (string) apply_filters( 'rls_app_url', $url ) ) );
+}
+
+/** A web app link; without an app address, the site's Contact page. */
+function rls_app_link( $path = '' ) {
+	$app = rls_app_url();
+	return '' !== $app ? $app . $path : home_url( '/contact/' );
+}
+
 /** Where the Bank Notes rates come from, for the admin screen: 'constant', 'banknotes' or '' (not set). */
 function rls_notes_api_source() {
 	if ( defined( 'RLS_NOTES_API' ) ) {
