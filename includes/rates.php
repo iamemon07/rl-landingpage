@@ -10,19 +10,16 @@ defined( 'ABSPATH' ) || exit;
 
 /**
  * Rates for the page: the RemitLand Rates data object, or null when that plugin is missing or has no data.
- * RemitLand Rates asks the CRM on every call (no cache of its own), so the site keeps a 10 second copy: page
- * views and every visitor's one-minute refresh share it, the CRM sees at most about six calls a minute whatever
- * the traffic, and a rate change shows within 10 seconds. Saving Settings → RemitLand Rates clears it at once.
+ * $live (the rates route, which every page load calls): Bank Notes rates and limits are read from the API on every
+ * call, never from a copy, so a reload always shows what the CRM has now. Without it (the first paint, before that call
+ * answers) a 10 second copy will do. Saving Settings → RemitLand Rates or Bank Notes clears the copies at once.
  */
-function rls_rates_data() {
-	$cached = get_transient( 'rls_rates_cache' );
+function rls_rates_data( $live = false ) {
+	$cached = $live ? false : get_transient( 'rls_rates_cache' );
 	if ( is_array( $cached ) ) {
 		return $cached;
 	}
-	$data = function_exists( 'rl_get_rates' ) ? rl_get_rates() : null;
-	if ( ! is_array( $data ) || empty( $data['currencies'] ) ) {
-		$data = null;
-	}
+	$data = rls_online_data();
 	// Kasra (Dec 21): Bank Notes rates, pairs and the branch table come from the bank notes API Emon shared
 	// (getExchangePairs); RemitLand Rates (Bahri) is used for Online FX only
 	$notes = rls_notes_rows();
@@ -37,6 +34,23 @@ function rls_rates_data() {
 		return null;
 	}
 	set_transient( 'rls_rates_cache', $data, 10 );
+	return $data;
+}
+
+/**
+ * The RemitLand Rates data (Online FX), or null. That plugin asks the CRM on every call, so a 10 second copy is shared by
+ * all visitors: the CRM sees at most about six calls a minute whatever the traffic.
+ */
+function rls_online_data() {
+	$copy = get_transient( 'rls_online_cache' );
+	if ( is_array( $copy ) ) {
+		return $copy;
+	}
+	$data = function_exists( 'rl_get_rates' ) ? rl_get_rates() : null;
+	if ( ! is_array( $data ) || empty( $data['currencies'] ) ) {
+		return null;
+	}
+	set_transient( 'rls_online_cache', $data, 10 );
 	return $data;
 }
 
@@ -87,18 +101,21 @@ function rls_notes_api_source() {
  * Bank Notes rows in the shape the calculators and the branch table read (same as the RemitLand Rates feed):
  * buy = what the branch pays in CAD for 1 unit (the pair's Buy leg), sell = what it charges (the Sell leg), the
  * feed's own texts kept as written, rateToBase / rateFromBase for the conversions. A leg that is not active leaves
- * that direction out. Kept for a minute; the last good copy (a day) covers a short outage of the API.
+ * that direction out. Each row names its pair as the API does (conversion, e.g. CAD/USD) and the currency its min / max
+ * are in (limitCurrency, the foreign one, as in the app). Read from the API on every call; the last good copy (a day)
+ * covers a short outage, and for 10 seconds after a failed call the API is not asked again (so page loads don't pile up).
  */
 function rls_notes_rows() {
 	$api = rls_notes_api();
 	if ( '' === $api ) {
 		return array();
 	}
-	// Both copies are kept per API address, so rows read from one environment are never shown once it changes.
+	// Kept per API address, so rows read from one environment are never shown once it changes.
 	$key  = 'rls_notes_rows_' . md5( $api );
-	$rows = get_transient( $key );
-	if ( is_array( $rows ) ) {
-		return $rows;
+	$last = get_transient( $key . '_last' );
+	$last = is_array( $last ) ? $last : array();
+	if ( get_transient( $key . '_down' ) ) {
+		return $last;
 	}
 	$res = wp_remote_post(
 		$api,
@@ -161,6 +178,8 @@ function rls_notes_rows() {
 			$meta = $names[ $code ] ?? array( $code, '' );
 			$rows[] = array(
 				'currency'     => $code,
+				'conversion'   => 'CAD/' . $code,
+				'limitCurrency' => $code,
 				'name'         => $meta[0],
 				'flag'         => $meta[1] ? 'https://flagcdn.com/' . $meta[1] . '.svg' : null,
 				'buy'          => $buy,
@@ -183,15 +202,14 @@ function rls_notes_rows() {
 		}
 	}
 	if ( $rows ) {
-		set_transient( $key, $rows, MINUTE_IN_SECONDS );
 		set_transient( $key . '_last', $rows, DAY_IN_SECONDS );
 		return $rows;
 	}
-	$last = get_transient( $key . '_last' );
-	return is_array( $last ) ? $last : array();
+	set_transient( $key . '_down', 1, 10 );
+	return $last;
 }
 
-/** The site's own rates route (cached copy above), or '' when RemitLand Rates is missing. */
+/** The site's own rates route (live, see rls_rates_data), or '' when RemitLand Rates is missing. */
 function rls_rates_url() {
 	return rest_url( 'remitland-site/v1/rates' );
 }
@@ -211,7 +229,7 @@ function rls_rates_route() {
 					define( 'DONOTCACHEPAGE', true );
 				}
 				@ini_set( 'serialize_precision', '-1' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors, WordPress.PHP.IniSet -- 1.4, not 1.3999999999999999
-				$data = rls_rates_data();
+				$data = rls_rates_data( true );
 				$body = $data ? $data : array( 'currencies' => array() );
 				// the banks' published rates ride along (read on a schedule, see banks.php)
 				$body['banks'] = rls_banks_public();
@@ -263,11 +281,12 @@ add_action( 'update_option_rlbn_settings', 'rls_rates_flush' );
 add_action( 'add_option_rlbn_settings', 'rls_rates_flush' );
 function rls_rates_flush() {
 	delete_transient( 'rls_rates_cache' );
+	delete_transient( 'rls_online_cache' );
 	delete_transient( 'rls_notes_rows' );
 	delete_transient( 'rls_notes_rows_last' );
 	$api = rls_notes_api();
 	if ( '' !== $api ) {
-		delete_transient( 'rls_notes_rows_' . md5( $api ) );
+		delete_transient( 'rls_notes_rows_' . md5( $api ) . '_down' );
 	}
 }
 

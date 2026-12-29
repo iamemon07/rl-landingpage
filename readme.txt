@@ -1,7 +1,7 @@
 === RemitLand Site ===
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 2.7.59
+Stable tag: 2.7.61
 License: GPLv2 or later
 
 Puts the RemitLand website (homepage and every page, the new design) on this WordPress site, exactly as designed, with live rates from the RemitLand Rates plugin.
@@ -16,7 +16,7 @@ Puts the RemitLand website (homepage and every page, the new design) on this Wor
 5. Changed your mind? "Undo: restore the previous site" (or deactivating the plugin) puts everything back exactly as it was.
 
 == Live rates ==
-* The RemitLand Rates plugin talks to the CRM and keeps the token. This plugin only reads from it: on the server for the first paint, then in the browser through the site's cached copy (/wp-json/remitland-site/v1/rates, 30 seconds) every minute and when a visitor clicks the refresh icon beside "Last updated".
+* The RemitLand Rates plugin talks to the CRM and keeps the token. This plugin only reads from it: on the server for the first paint, then in the browser through the site's own route (/wp-json/remitland-site/v1/rates; Bank Notes live, Online FX up to 10 seconds old) on every page load, every minute and when a visitor clicks the refresh icon beside "Last updated".
 * Branch rates feed the Toronto rates list and every Bank Notes calculator. Online FX uses the onlineFx rates from RemitLand Rates 1.1.0 and later; while that list is empty it shows indicative rates.
 * RemitLand Rates' own front-end script is switched off on the design pages only (it fills the old site's markup). Its settings, REST route and shortcodes are untouched.
 * If RemitLand Rates is inactive or returns nothing, the site shows "Rates are temporarily unavailable" and never made-up numbers.
@@ -29,6 +29,14 @@ Puts the RemitLand website (homepage and every page, the new design) on this Wor
 * If a caching or optimisation plugin is used (WP Rocket, LiteSpeed Cache, Autoptimize...), clear its cache after updating. The design's scripts are already marked to be skipped by JavaScript optimisers, and the rates re-check themselves right after a cached page loads.
 
 == Changelog ==
+
+= 2.7.61 =
+* Bank Notes rates and order limits are read live from the bank notes API on every page load, refresh click and one-minute refresh, with no saved copy in between: a change in the CRM shows on the next reload. Online FX keeps its 10 second copy.
+* If the API does not answer, the last good rates are shown and it is asked again after 10 seconds.
+
+= 2.7.60 =
+* Bank Notes rates and order limits: a rate, minimum or maximum changed in the CRM is now served within about 20 seconds (it could take 70). An open page still re-reads it every minute, or at once with the refresh icon.
+* The rates feed (/wp-json/remitland-site/v1/rates) names the pair on each Bank Notes row, as the bank notes API does: conversion ("CAD/USD") and limitCurrency (the currency the minimum and maximum are in).
 
 = 2.7.59 =
 * Dashboard: the Bank notes booking text no longer mentions a CAD 3,000 cap; the amount limits come from the bank notes API.

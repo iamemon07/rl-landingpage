@@ -21,3 +21,4 @@ foreach ( array( 'rls_state', 'rls_prev_front', 'rls_contact_email', 'rls_versio
 }
 
 delete_transient( 'rls_rates_cache' );
+delete_transient( 'rls_online_cache' );

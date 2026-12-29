@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       RemitLand Site
  * Description:       Puts the RemitLand website (homepage + all pages, the new design) on this site. Live rates come from the RemitLand Rates plugin. Goes live as soon as it is activated or updated; RemitLand Site → Pages → Undo puts the previous site back.
- * Version:           2.7.59
+ * Version:           2.7.61
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            RemitLand
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RLS_VERSION', '2.7.59' );
+define( 'RLS_VERSION', '2.7.61' );
 define( 'RLS_FILE', __FILE__ );
 define( 'RLS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'RLS_URL', plugin_dir_url( __FILE__ ) );
