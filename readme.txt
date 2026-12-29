@@ -1,7 +1,7 @@
 === RemitLand Site ===
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 2.7.61
+Stable tag: 2.7.62
 License: GPLv2 or later
 
 Puts the RemitLand website (homepage and every page, the new design) on this WordPress site, exactly as designed, with live rates from the RemitLand Rates plugin.
@@ -29,6 +29,10 @@ Puts the RemitLand website (homepage and every page, the new design) on this Wor
 * If a caching or optimisation plugin is used (WP Rocket, LiteSpeed Cache, Autoptimize...), clear its cache after updating. The design's scripts are already marked to be skipped by JavaScript optimisers, and the rates re-check themselves right after a cached page loads.
 
 == Changelog ==
+
+= 2.7.62 =
+* Bank Notes calculators: the CAD minimum and maximum of a pair (QuoteMinAmount / QuoteMaxAmount from the bank notes API) now show the red strip too ("The minimum order is CAD 300."). The foreign-currency limits work as before; an order has to fit both.
+* The changed scripts have new file names, so browsers and CDNs that cached the old ones load the fix.
 
 = 2.7.61 =
 * Bank Notes rates and order limits are read live from the bank notes API on every page load, refresh click and one-minute refresh, with no saved copy in between: a change in the CRM shows on the next reload. Online FX keeps its 10 second copy.

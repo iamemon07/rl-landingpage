@@ -102,7 +102,8 @@ function rls_notes_api_source() {
  * buy = what the branch pays in CAD for 1 unit (the pair's Buy leg), sell = what it charges (the Sell leg), the
  * feed's own texts kept as written, rateToBase / rateFromBase for the conversions. A leg that is not active leaves
  * that direction out. Each row names its pair as the API does (conversion, e.g. CAD/USD) and the currency its min / max
- * are in (limitCurrency, the foreign one, as in the app). Read from the API on every call; the last good copy (a day)
+ * are in (limitCurrency, the foreign one, as in the app); the legs' …CadMin / …CadMax are the
+ * limits on the CAD amount (the API's QuoteMinAmount / QuoteMaxAmount). Read from the API on every call; the last good copy (a day)
  * covers a short outage, and for 10 seconds after a failed call the API is not asked again (so page loads don't pile up).
  */
 function rls_notes_rows() {
@@ -197,6 +198,10 @@ function rls_notes_rows() {
 					'outMax'  => null !== $out_t ? $lim( $sell_leg, 'BaseMaxAmount' ) : null,
 					'inMin'   => null !== $in_t ? $lim( $buy_leg, 'BaseMinAmount' ) : null,
 					'inMax'   => null !== $in_t ? $lim( $buy_leg, 'BaseMaxAmount' ) : null,
+					'outCadMin' => null !== $out_t ? $lim( $sell_leg, 'QuoteMinAmount' ) : null,
+					'outCadMax' => null !== $out_t ? $lim( $sell_leg, 'QuoteMaxAmount' ) : null,
+					'inCadMin'  => null !== $in_t ? $lim( $buy_leg, 'QuoteMinAmount' ) : null,
+					'inCadMax'  => null !== $in_t ? $lim( $buy_leg, 'QuoteMaxAmount' ) : null,
 				),
 			);
 		}
